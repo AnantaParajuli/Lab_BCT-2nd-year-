@@ -73,5 +73,25 @@ print(multiples)
 
 Q.8.Write is_even(n) that returns True or False.
 
+def is_even(n):
+    if n % 2 == 0:
+        return True
+    else:
+        return False
+n = int(input(“Enter a number: “))
+print(is_even(n))
+
+Q.9.Write slope(p1,p2) that returns dy/dx, or None for a vertical line
+
+def slope(p1, p2):
+    dx = p2[0] - p1[0]
+    dy = p2[1] - p1[1]
+    if dx == 0:
+        return None
+    else:
+        return dy / dx
+p1 = (2, 3)
+p2 = (4, 7)
+print(slope(p1, p2))
 
 
