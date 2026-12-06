@@ -1,4 +1,4 @@
-#Ask the user for x1,y1,x2,y2. then print dx=x2-x1 and dy=y2-y1
+Q.1.Ask the user for x1,y1,x2,y2. then print dx=x2-x1 and dy=y2-y1
 
 x1 = float(input("Enter x1: "))
 y1 = float(input("Enter y1: "))
@@ -10,3 +10,13 @@ dy = y2 - y1
 
 print("dx =", dx)
 print("dy =", dy)
+
+Q.2.Take a number from the user and print whether it is positive, negative, or zero
+
+num = int(input("Enter a number: "))
+if num > 0:
+    print("The number is positive")
+elif num < 0:
+    print("The number is negative")
+else:
+    print("The number is zero")
