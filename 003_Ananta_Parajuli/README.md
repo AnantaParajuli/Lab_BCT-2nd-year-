@@ -1,1 +1,1 @@
-Lab Report 1 Submission
+Lab Report Submission
